@@ -1,0 +1,24 @@
+{
+  "name": "iqdb-tags",
+  "version": "1.0.0",
+  "description": "Script was created to make editor's life easier. This code will allow you:",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "http://local_proxy@127.0.0.1:63962/git/7KiLL/iqdb-tags"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^24.9.1",
+    "sass": "^1.93.2",
+    "typescript": "^5.9.3",
+    "vite": "^7.1.11"
+  }
+}

@@ -1,0 +1,90 @@
+/**
+ * Main styles entry point
+ */
+
+// Import the IQDB styles
+@import './iqdb.scss';
+
+// Development mode styles
+body {
+  font-family: 'Century Gothic', sans-serif;
+  margin: 0;
+  padding: 20px;
+  background: #f5f5f5;
+}
+
+#app {
+  max-width: 1200px;
+  margin: 0 auto;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+
+  h1 {
+    color: #333;
+    border-bottom: 2px solid #006FFA;
+    padding-bottom: 10px;
+  }
+
+  p {
+    color: #666;
+    line-height: 1.6;
+  }
+}
+
+#board-selector {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 20px 0;
+
+  button {
+    padding: 10px 20px;
+    background: #006FFA;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background 0.3s;
+
+    &:hover {
+      background: #0056cc;
+    }
+
+    &:active {
+      transform: translateY(1px);
+    }
+  }
+}
+
+#content {
+  margin-top: 30px;
+  padding: 20px;
+  background: #fafafa;
+  border-radius: 4px;
+  min-height: 200px;
+
+  .test-board-container {
+    margin-top: 20px;
+
+    #board-ui {
+      margin-top: 15px;
+      padding: 15px;
+      background: white;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+    }
+  }
+}
+
+// Additional utility styles
+.btn {
+  cursor: pointer;
+  transition: all 0.2s;
+
+  &:active {
+    transform: scale(0.98);
+  }
+}

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IQDB Tags - Development</title>
+</head>
+<body>
+  <div id="app">
+    <h1>IQDB Tags - Local Development</h1>
+    <p>This is a development environment for the IQDB tags script.</p>
+    <p>Select a board to test:</p>
+
+    <div id="board-selector">
+      <button data-board="konachan">Konachan</button>
+      <button data-board="yandere">Yande.re</button>
+      <button data-board="danbooru">Danbooru</button>
+      <button data-board="gelbooru">Gelbooru</button>
+      <button data-board="shuushuu">E-ShuuShuu</button>
+      <button data-board="sankaku">Sankaku</button>
+      <button data-board="anime-pictures">Anime Pictures</button>
+      <button data-board="manga-drawing">Manga Drawing</button>
+      <button data-board="zerochan">Zerochan</button>
+    </div>
+
+    <div id="content">
+      <!-- Board-specific content will be rendered here -->
+    </div>
+  </div>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
